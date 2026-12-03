@@ -19,30 +19,14 @@ void vector_max() {
     (void)best;
 }
 
-void pick_max() {
-    int a = 17, b = 42, c = 8;
-    int m = a;
-    if (b > m) m = b;
-    if (c > m) m = c;
-    (void)m;
-}
-
-void small_factorial() {
-    int result = 1;
-    for (int i = 1; i <= 6; ++i) result *= i;
-    (void)result;
-}
-
 extern "C" int quiet_lantern();
-extern "C" void golden_grove();
-extern "C" void misty_compass();
+extern "C" void amber_haven();
+extern "C" void radiant_willow();
 
 int main() {
     min_of_two();
     vector_max();
-    pick_max();
-    small_factorial();
-    golden_grove();
-    misty_compass();
+    amber_haven();
+    radiant_willow();
     return quiet_lantern();
 }
